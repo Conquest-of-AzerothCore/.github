@@ -4,7 +4,7 @@
 
 **Conquest of Azeroth, rebuilt on [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) for the World of Warcraft 3.3.5a client.**
 
-[Website](https://coa-development.org/) · [Discord](https://discord.gg/2gmvcRXZTK) · [Source](https://github.com/Conquest-of-AzerothCore/coa-development) · [Report a bug](https://github.com/Conquest-of-AzerothCore/coa-development/issues)
+[Website](https://coa-core.org/) · [Discord](https://discord.gg/2gmvcRXZTK) · [Source](https://github.com/Conquest-of-AzerothCore/coa-development) · [Report a bug](https://github.com/Conquest-of-AzerothCore/coa-development/issues)
 
 </div>
 
@@ -44,7 +44,7 @@ can be wiped at any time.
 
 ## Play and help test
 
-1. Create an account on [coa-development.org](https://coa-development.org/).
+1. Create an account on [coa-development.org](https://coa-core.org/).
 2. Join the [Discord](https://discord.gg/2gmvcRXZTK) for the realmlist, client setup and announcements.
 3. Found something broken? [Open an issue](https://github.com/Conquest-of-AzerothCore/coa-development/issues)
    with the steps to reproduce it.
